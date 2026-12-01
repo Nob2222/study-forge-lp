@@ -85,8 +85,8 @@ button { font: inherit; color: inherit; }
 .sell { background: var(--white); color: var(--ink); border: var(--edge); border-radius: var(--r-s); box-shadow: var(--drop-s) var(--line); font-family: var(--pop); font-synthesis: none; font-size: clamp(1.1rem, 5.5cqw, 1.3rem); line-height: 1.4; }
 .sell:nth-child(odd), .asks li:nth-child(odd), .shots li:nth-child(odd) { rotate: calc(var(--tilt) * -1); }
 .sell:nth-child(even), .asks li:nth-child(even), .shots li:nth-child(even) { rotate: var(--tilt); }
-.sell a { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; min-height: 44px; padding: 0.3em 0.75em; text-decoration: none; }
-.sell a::after { content: ''; flex: none; width: 0.5em; height: 0.5em; margin: -0.2em 0.1em 0 0; border: solid var(--hot); border-width: 0 0.2em 0.2em 0; rotate: 45deg; transition: translate 0.14s; }
+.sell a { position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; min-height: 44px; padding: 0.3em 1.7em 0.3em 0.75em; text-decoration: none; }
+.sell a::after { content: ''; position: absolute; right: 0.8em; top: 50%; width: 0.5em; height: 0.5em; margin-top: -0.42em; border: solid var(--hot); border-width: 0 0.2em 0.2em 0; rotate: 45deg; transition: translate 0.14s; }
 .sell a:active::after { translate: 0 0.22em; }
 .sell b { font-weight: 400; }
 .paused { padding: 0.08em 0.75em; background: var(--ink); color: var(--white); border-radius: 999px; font-weight: 400; font-size: 0.74em; line-height: 1.6; white-space: nowrap; }
